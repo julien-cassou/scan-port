@@ -11,7 +11,7 @@ int scan_port(const char* ip, int port) {
     int sockfd = socket(AF_INET, SOCK_STREAM, 0);
     if (sockfd < 0) {
         fprintf(stderr, "Erreur lors de la création du socket (scan_port)\n");
-        return EXIT_FAILURE;
+        return -1;
     }
 
     struct sockaddr_in addr;
@@ -22,7 +22,7 @@ int scan_port(const char* ip, int port) {
     addr.sin_port = htons(port);
     inet_pton(AF_INET, ip, &addr.sin_addr);
 
-    
+
     int res = connect(sockfd, (const struct sockaddr*) &addr, sizeof (addr));
     
     close(sockfd);
