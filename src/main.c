@@ -18,7 +18,7 @@ int main (int argc, char *argv[]) {
     const int N = 8;
     pid_t pids[N];
 
-    char banner[100];
+    char banner[512];
     const int b_size = sizeof(banner);
 
     // Scanning ...

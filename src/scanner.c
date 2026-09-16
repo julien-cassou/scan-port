@@ -43,6 +43,9 @@ int scan_port(const char* ip, int port, char *banner, int b_size) {
         return 0;
     }
 
+    const char *msg = "HEAD / HTTP/1.0\r\n\r\n"; 
+    send(sockfd, msg, strlen(msg), 0);
+
     // Banner
     if (banner != NULL) {
         memset(banner, 0, b_size);
