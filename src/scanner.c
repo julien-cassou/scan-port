@@ -1,6 +1,6 @@
 #include "scanner.h"
 
-// Includes générale
+// General includes
 #include <string.h>
 #include <unistd.h>
 #include <sys/socket.h>
