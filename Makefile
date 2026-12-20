@@ -2,7 +2,7 @@ CC = gcc
 CFLAGS = -Wall -Wextra -Werror -Iinclude
 SRC = src/main.c src/scanner.c
 OBJ = $(SRC:.c=.o)
-TARGET = port-scanner
+TARGET = scan-port
 
 all: $(TARGET)
 
